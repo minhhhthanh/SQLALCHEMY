@@ -6,7 +6,7 @@ from sqlalchemy.orm import declarative_base
 
 # <dialect>+<driver>://<username>:<password>@<host>:<port>/<database_name>
 url = "sqlite:///sqlite.db" # .db .sqlite .sqlite3
-engine = create_engine(url)
+engine = create_engine(url,echo=True)
 Base = declarative_base() #class
 
 
